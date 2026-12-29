@@ -5,10 +5,10 @@ Webservice serving the Roundcube Plugins Repository
 This project is a replacement for the old packagist-based repository for Roundcube Plugins.
 
 It consists of a **server part** which emulates the packagist API to act as a Composer repository.
-It serves static files from the frozen packagist repository in order to keep old insrallations
-working while still maintained Roudcube plugins are now published at packagist.org and served from there.
+It serves static files from the frozen packagist repository in order to keep old installations
+working while still maintained Roundcube plugins are now published at packagist.org and served from there.
 
-The second part is a **singe-page app** providing a minimalist UI to search the packagist.org repository
+The second part is a **single-page app** providing a minimalist UI to search the packagist.org repository
 for Roundcube plugins.
 
 ## Server
@@ -19,11 +19,11 @@ Endpoint serving packagist API requests from Composer.
 
 ## `proxy.php`
 
-Proxies API requests to the public packagist repositor API.
+Proxies API requests to the public packagist repository API.
 
 ## `update.php`
 
-Fetches roudcube-plugin packages registered at packagist.org and removes them from the static files
+Fetches roundcube-plugin packages registered at packagist.org and removes them from the static files
 served by `packagist.php`. This is to be executed periodically by a cron job.
 
 
