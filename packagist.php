@@ -39,7 +39,7 @@ $cacheFile = $DATA_DIR . $path;
 $logger->info('>> ' . RequestSerializer::toString($request));
 $logger->info('>> CACHE FILE = ' . $cacheFile);
 
-// create PSR7 reponse object
+// create PSR7 response object
 if ($path === '/downloads/' && $request->getMethod() === 'POST') {
   $response = new JsonResponse(["status" => "success"], 201);
 } else if (is_readable($cacheFile)) {

@@ -16,14 +16,14 @@
 
       <h2>How to write plugins</h2>
       <p>
-        Roudcube plugins are basically uniquely named folders with some conventions about their contents.
+        Roundcube plugins are basically uniquely named folders with some conventions about their contents.
         Read the full documentation <a href="https://github.com/roundcube/roundcubemail/wiki/Plugin-API#how-to-write-a-plugin">How to Write a Plugin</a>
         in our Github wiki.
       </p>
       <p>
         We suggest to use Composer to install plugins and therefore Roundcube plugins can be published
-        as a Composer package of the type <code>roudcube-plugin</code>. All it takes for that is to
-        create a <code>composer.json</code> file inside the plugin folder and pusbilish it in a public
+        as a Composer package of the type <code>roundcube-plugin</code>. All it takes for that is to
+        create a <code>composer.json</code> file inside the plugin folder and publish it in a public
         source code repository. For more details about the <code>composer.json</code> file and how to
         add them to our plugin repository, just read on.
       </p>
@@ -38,7 +38,7 @@
       <p>
         When creating your plugin's <code>composer.json</code> file, just make sure to
         set <code>"type": "roundcube-plugin"</code>. The <code>extra</code> section
-        allows to define Roudcube specific settings.
+        allows to define Roundcube specific settings.
       </p>
 
       <p>
@@ -79,7 +79,7 @@
       <h3>Roundcube version constraints</h3>
       <p>
         Plugins, including specific versions of plugins, can define min and max versions of Roundcube webmail
-        they are made for. Because the Roundcube codebase continously evolves and internal functions and APIs
+        they are made for. Because the Roundcube codebase continuously evolves and internal functions and APIs
         may change over time, this is how plugin developers can express what version of Roundcube a plugin
         is built for and tested with. Either value is optional and can be omitted.
       </p>
@@ -93,7 +93,7 @@
 
       <h3>Database schema initialization and upgrading</h3>
       <p>
-        In case you plugin requires additional tables in the Roundcube database, the plugin installer
+        In case your plugin requires additional tables in the Roundcube database, the plugin installer
         can take care of their initialization when installing the plugin as well as keeping the schema up-to-date.
         This is done by specifying the sql-dir option in the <code>extra/roundcube</code> section.
         The value should be a relative path to a directory holding the SQL initialization and update files:
@@ -118,7 +118,7 @@
         postgres/
             2014022500.sql
             2014121600.sql
-        sqllite/
+        sqlite/
             2014121600.sql
         mysql.initial.sql
         postgres.initial.sql

@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Proxies API requests to the public packagist repositor API
+ * Proxies API requests to the public packagist repository API
  * by injecting a `type=roundcube-plugin` query parameter.
  */
 
